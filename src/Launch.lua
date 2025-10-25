@@ -16,6 +16,10 @@ launch = { }
 SetMainObject(launch)
 
 function launch:OnInit()
+package.cpath = package.cpath .. ';C:/Users/mirli/AppData/Roaming/JetBrains/IntelliJIdea2025.2/plugins/IntelliJ-EmmyLua/debugger/emmy/windows/x64/?.dll'
+local dbg = require('emmy_core')
+dbg.tcpListen('localhost', 9966)
+
 	self.devMode = false
 	self.installedMode = false
 	self.versionNumber = "?"
