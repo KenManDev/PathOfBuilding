@@ -36,7 +36,7 @@ dbg.tcpListen('localhost', 9966)
 		-- Perform an immediate update to download the latest version
 		ConClear()
 		ConPrintf("Please wait while we complete installation...\n")
-		local updateMode, errMsg = LoadModule("UpdateCeck")
+		local updateMode, errMsg = LoadModule("UpdateCheck")
 		if not updateMode then
 			self.updateErrMsg = errMsg
 		elseif updateMode ~= "none" then
